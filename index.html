@@ -1,18 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Portfolio of Sara Abdellah, a Software Engineering student learning web development and building practical projects.">
+          content="Portfolio of Sara Abdellah, a Software Engineering student learning web development and building practical projects.">
+
+    <meta name="keywords"
+          content="Sara Abdellah, Software Engineering, Web Development, HTML, CSS, JavaScript, Java">
+
+    <meta name="author"
+          content="Sara Abdellah">
 
     <title>Sara Abdellah | Software Engineering Student</title>
 
     <link rel="stylesheet" href="style.css">
+
 </head>
 
+
 <body>
+
+
+<!-- Scroll Progress -->
+
+<div class="scroll-progress" id="scroll-progress"></div>
+
+
 
 <!-- =========================
      NAVIGATION
@@ -22,9 +42,12 @@
 
     <nav class="navbar container">
 
-        <a href="#home" class="logo">
+        <a href="#home"
+           class="logo"
+           aria-label="Sara Abdellah Home">
             Sara<span>.</span>
         </a>
+
 
         <button
             class="menu-toggle"
@@ -32,33 +55,47 @@
             aria-label="Open navigation menu"
             aria-expanded="false"
             aria-controls="nav-links">
+
             ☰
+
         </button>
+
 
         <ul class="nav-links" id="nav-links">
 
             <li>
-                <a href="#home">Home</a>
+                <a href="#home" class="nav-link active">
+                    Home
+                </a>
             </li>
 
             <li>
-                <a href="#about">About</a>
+                <a href="#about" class="nav-link">
+                    About
+                </a>
             </li>
 
             <li>
-                <a href="#skills">Skills</a>
+                <a href="#skills" class="nav-link">
+                    Skills
+                </a>
             </li>
 
             <li>
-                <a href="#projects">Projects</a>
+                <a href="#projects" class="nav-link">
+                    Projects
+                </a>
             </li>
 
             <li>
-                <a href="#education">Education</a>
+                <a href="#education" class="nav-link">
+                    Education
+                </a>
             </li>
 
             <li>
-                <a href="#contact" class="nav-contact">
+                <a href="#contact"
+                   class="nav-contact nav-link">
                     Contact Me
                 </a>
             </li>
@@ -70,16 +107,19 @@
 </header>
 
 
+
 <main>
 
 
+
 <!-- =========================
-     HERO SECTION
+     HERO
 ========================= -->
 
 <section class="hero section" id="home">
 
     <div class="container hero-content">
+
 
         <div class="hero-text">
 
@@ -87,33 +127,47 @@
                 WELCOME TO MY DIGITAL SPACE
             </p>
 
+
             <h1>
                 Hello, I'm
                 <span class="highlight">Sara.</span>
             </h1>
 
+
             <h2>
                 Software Engineering Student
             </h2>
 
+
             <p class="hero-description">
+
                 I am a Software Engineering student learning to
                 turn ideas into useful digital experiences through
                 programming, web development, and problem solving.
+
             </p>
+
 
             <div class="hero-buttons">
 
-                <a href="#projects" class="btn btn-primary">
+                <a href="#projects"
+                   class="btn btn-primary">
+
                     Explore My Work
                     <span>→</span>
+
                 </a>
 
-                <a href="#contact" class="btn btn-secondary">
+
+                <a href="#contact"
+                   class="btn btn-secondary">
+
                     Let's Connect
+
                 </a>
 
             </div>
+
 
             <div class="hero-status">
 
@@ -126,6 +180,7 @@
             </div>
 
         </div>
+
 
 
         <!-- Developer Code Card -->
@@ -147,6 +202,7 @@
                     </span>
 
                 </div>
+
 
 <pre><code><span class="code-purple">const</span> developer = {
 
@@ -176,12 +232,14 @@
 
 
 <!-- =========================
-     ABOUT SECTION
+     ABOUT
 ========================= -->
 
-<section class="section about" id="about">
+<section class="section about"
+         id="about">
 
     <div class="container">
+
 
         <div class="section-heading">
 
@@ -201,7 +259,9 @@
         </div>
 
 
+
         <div class="about-wrapper">
+
 
             <!-- Profile -->
 
@@ -216,13 +276,21 @@
 
                 </div>
 
+
                 <div class="profile-label">
 
                     <span class="profile-line"></span>
 
                     <div>
-                        <strong>Sara Abdellah</strong>
-                        <small>Software Engineering Student</small>
+
+                        <strong>
+                            Sara Abdellah
+                        </strong>
+
+                        <small>
+                            Software Engineering Student
+                        </small>
+
                     </div>
 
                 </div>
@@ -230,71 +298,119 @@
             </div>
 
 
+
             <!-- About Text -->
 
             <div class="about-text">
 
                 <p class="about-intro">
+
                     I am a Software Engineering student who is
                     developing practical skills in programming,
                     web development, and problem solving.
+
                 </p>
 
+
                 <p>
+
                     My learning journey involves understanding
                     programming fundamentals, designing web pages,
                     writing clean code, debugging errors, and
                     building projects that turn what I learn into
                     something practical.
+
                 </p>
 
+
                 <p>
+
                     I enjoy learning step by step and improving
                     through practice. Every project gives me a
                     chance to understand technology better and
                     become a stronger problem solver.
+
                 </p>
 
+
                 <p>
+
                     My long-term goal is to become a skilled
                     full-stack developer capable of building
                     complete web applications and solving
                     real-world problems through technology.
+
                 </p>
 
 
-                <!-- Developer Identity -->
 
                 <div class="about-details">
 
+
                     <div class="detail-item">
-                        <span class="detail-icon">&lt;/&gt;</span>
+
+                        <span class="detail-icon">
+                            &lt;/&gt;
+                        </span>
 
                         <div>
-                            <strong>Focus</strong>
-                            <span>Web Development</span>
+
+                            <strong>
+                                Focus
+                            </strong>
+
+                            <span>
+                                Web Development
+                            </span>
+
                         </div>
+
                     </div>
 
 
+
                     <div class="detail-item">
-                        <span class="detail-icon">⌘</span>
+
+                        <span class="detail-icon">
+                            ⌘
+                        </span>
 
                         <div>
-                            <strong>Approach</strong>
-                            <span>Learn • Build • Improve</span>
+
+                            <strong>
+                                Approach
+                            </strong>
+
+                            <span>
+                                Learn • Build • Improve
+                            </span>
+
                         </div>
+
                     </div>
 
 
+
                     <div class="detail-item">
-                        <span class="detail-icon">→</span>
+
+                        <span class="detail-icon">
+                            →
+                        </span>
 
                         <div>
-                            <strong>Goal</strong>
-                            <span>Full-Stack Development</span>
+
+                            <strong>
+                                Goal
+                            </strong>
+
+                            <span>
+                                Full-Stack Development
+                            </span>
+
                         </div>
+
                     </div>
+
 
                 </div>
 
@@ -309,12 +425,14 @@
 
 
 <!-- =========================
-     SKILLS SECTION
+     SKILLS
 ========================= -->
 
-<section class="section skills" id="skills">
+<section class="section skills"
+         id="skills">
 
     <div class="container">
+
 
         <div class="section-heading">
 
@@ -334,16 +452,27 @@
         </div>
 
 
+
         <div class="skills-grid">
+
 
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">01</span>
-                    <span class="skill-icon">🌐</span>
+
+                    <span class="skill-number">
+                        01
+                    </span>
+
+                    <span class="skill-icon">
+                        🌐
+                    </span>
+
                 </div>
 
-                <h3>HTML5</h3>
+                <h3>
+                    HTML5
+                </h3>
 
                 <p>
                     Creating structured, semantic, and
@@ -357,14 +486,24 @@
             </article>
 
 
+
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">02</span>
-                    <span class="skill-icon">✦</span>
+
+                    <span class="skill-number">
+                        02
+                    </span>
+
+                    <span class="skill-icon">
+                        ✦
+                    </span>
+
                 </div>
 
-                <h3>CSS3</h3>
+                <h3>
+                    CSS3
+                </h3>
 
                 <p>
                     Designing responsive layouts with
@@ -378,14 +517,24 @@
             </article>
 
 
+
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">03</span>
-                    <span class="skill-icon">JS</span>
+
+                    <span class="skill-number">
+                        03
+                    </span>
+
+                    <span class="skill-icon">
+                        JS
+                    </span>
+
                 </div>
 
-                <h3>JavaScript</h3>
+                <h3>
+                    JavaScript
+                </h3>
 
                 <p>
                     Developing programming logic and
@@ -399,14 +548,24 @@
             </article>
 
 
+
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">04</span>
-                    <span class="skill-icon">☕</span>
+
+                    <span class="skill-number">
+                        04
+                    </span>
+
+                    <span class="skill-icon">
+                        ☕
+                    </span>
+
                 </div>
 
-                <h3>Java</h3>
+                <h3>
+                    Java
+                </h3>
 
                 <p>
                     Practicing programming fundamentals,
@@ -420,14 +579,24 @@
             </article>
 
 
+
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">05</span>
-                    <span class="skill-icon">⌘</span>
+
+                    <span class="skill-number">
+                        05
+                    </span>
+
+                    <span class="skill-icon">
+                        ⌘
+                    </span>
+
                 </div>
 
-                <h3>Git & GitHub</h3>
+                <h3>
+                    Git & GitHub
+                </h3>
 
                 <p>
                     Learning version control and managing
@@ -441,14 +610,24 @@
             </article>
 
 
+
             <article class="skill-card">
 
                 <div class="skill-top">
-                    <span class="skill-number">06</span>
-                    <span class="skill-icon">◆</span>
+
+                    <span class="skill-number">
+                        06
+                    </span>
+
+                    <span class="skill-icon">
+                        ◆
+                    </span>
+
                 </div>
 
-                <h3>Problem Solving</h3>
+                <h3>
+                    Problem Solving
+                </h3>
 
                 <p>
                     Practicing logical thinking, debugging,
@@ -461,6 +640,7 @@
 
             </article>
 
+
         </div>
 
     </div>
@@ -470,12 +650,14 @@
 
 
 <!-- =========================
-     PROJECTS SECTION
+     PROJECTS
 ========================= -->
 
-<section class="section projects" id="projects">
+<section class="section projects"
+         id="projects">
 
     <div class="container">
+
 
         <div class="section-heading">
 
@@ -493,6 +675,7 @@
             </p>
 
         </div>
+
 
 
         <div class="projects-grid">
@@ -515,7 +698,7 @@
                 </div>
 
 
-                <div class="project-visual project-visual-one">
+                <div class="project-visual">
 
                     <span class="visual-code">
                         &lt;/&gt;
@@ -531,22 +714,37 @@
                     </h3>
 
                     <p>
+
                         A responsive personal website presenting
                         my background, skills, projects, education,
                         and goals as a Software Engineering student.
+
                     </p>
+
 
                     <div class="project-tags">
 
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <span>
+                            HTML
+                        </span>
+
+                        <span>
+                            CSS
+                        </span>
+
+                        <span>
+                            JavaScript
+                        </span>
 
                     </div>
 
-                    <a href="#contact" class="project-link">
+
+                    <a href="#contact"
+                       class="project-link">
+
                         View Project
                         <span>→</span>
+
                     </a>
 
                 </div>
@@ -572,7 +770,7 @@
                 </div>
 
 
-                <div class="project-visual project-visual-two">
+                <div class="project-visual">
 
                     <span class="visual-food">
                         ☕
@@ -588,22 +786,37 @@
                     </h3>
 
                     <p>
+
                         A structured food delivery menu designed
                         to present food items and prices in a
                         clear and readable format.
+
                     </p>
+
 
                     <div class="project-tags">
 
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>Web Design</span>
+                        <span>
+                            HTML
+                        </span>
+
+                        <span>
+                            CSS
+                        </span>
+
+                        <span>
+                            Web Design
+                        </span>
 
                     </div>
 
-                    <a href="#contact" class="project-link">
+
+                    <a href="#contact"
+                       class="project-link">
+
                         View Project
                         <span>→</span>
+
                     </a>
 
                 </div>
@@ -629,7 +842,7 @@
                 </div>
 
 
-                <div class="project-visual project-visual-three">
+                <div class="project-visual">
 
                     <span class="visual-keyboard">
                         ⌨
@@ -645,27 +858,43 @@
                     </h3>
 
                     <p>
+
                         Small programming projects created to
                         practice variables, conditions, loops,
                         functions, and problem solving.
+
                     </p>
+
 
                     <div class="project-tags">
 
-                        <span>Java</span>
-                        <span>JavaScript</span>
-                        <span>Git</span>
+                        <span>
+                            Java
+                        </span>
+
+                        <span>
+                            JavaScript
+                        </span>
+
+                        <span>
+                            Git
+                        </span>
 
                     </div>
 
-                    <a href="#contact" class="project-link">
+
+                    <a href="#contact"
+                       class="project-link">
+
                         View Project
                         <span>→</span>
+
                     </a>
 
                 </div>
 
             </article>
+
 
         </div>
 
@@ -679,9 +908,11 @@
      EDUCATION
 ========================= -->
 
-<section class="section education" id="education">
+<section class="section education"
+         id="education">
 
     <div class="container">
+
 
         <div class="section-heading">
 
@@ -690,7 +921,9 @@
             </p>
 
             <h2>
-                <span class="highlight">Education</span>
+                <span class="highlight">
+                    Education
+                </span>
             </h2>
 
             <p>
@@ -700,11 +933,13 @@
         </div>
 
 
+
         <div class="education-card">
 
             <div class="education-icon">
                 🎓
             </div>
+
 
             <div class="education-content">
 
@@ -712,20 +947,26 @@
                     CURRENT STUDIES
                 </p>
 
+
                 <h3>
                     Bachelor's Degree in Software Engineering
                 </h3>
+
 
                 <p class="education-place">
                     Arba Minch University
                 </p>
 
+
                 <p>
+
                     Studying software development, programming,
                     software design, and computer science concepts
                     while building practical technical skills
                     through projects and continuous learning.
+
                 </p>
+
 
                 <div class="education-line">
 
@@ -757,9 +998,11 @@
      CONTACT
 ========================= -->
 
-<section class="section contact" id="contact">
+<section class="section contact"
+         id="contact">
 
     <div class="container">
+
 
         <div class="contact-box">
 
@@ -767,23 +1010,36 @@
                 LET'S CONNECT
             </p>
 
+
             <h2>
                 Have a Project in
-                <span class="highlight">Mind?</span>
+                <span class="highlight">
+                    Mind?
+                </span>
             </h2>
 
+
             <p>
+
                 I am always interested in learning,
                 collaborating, and connecting with people
                 who share an interest in technology and
                 software development.
+
             </p>
 
-            <a href="mailto:your.email@example.com"
-               class="btn btn-primary">
-                Send Me an Email
-                <span>→</span>
-            </a>
+
+            <div class="contact-actions">
+
+                <a href="sarah841sa@gmail.com"
+                   class="btn btn-primary">
+
+                    Send Me an Email
+                    <span>→</span>
+
+                </a>
+
+            </div>
 
 
             <div class="social-links">
@@ -791,14 +1047,30 @@
                 <a href="https://github.com/"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     GitHub
+
                 </a>
+
 
                 <a href="https://www.linkedin.com/"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     LinkedIn
+
                 </a>
+
+            </div>
+
+
+            <div class="availability">
+
+                <span class="availability-dot"></span>
+
+                <span>
+                    Open to learning, collaboration & opportunities
+                </span>
 
             </div>
 
@@ -807,6 +1079,7 @@
     </div>
 
 </section>
+
 
 </main>
 
@@ -821,10 +1094,15 @@
     <div class="container footer-content">
 
         <p>
+
             &copy;
+
             <span id="current-year"></span>
+
             Sara Abdellah. All rights reserved.
+
         </p>
+
 
         <a href="#home">
             Back to Top ↑
@@ -835,9 +1113,22 @@
 </footer>
 
 
-<!-- JavaScript -->
+
+<!-- Back To Top -->
+
+<button
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top">
+
+    ↑
+
+</button>
+
+
+
 <script src="script.js"></script>
 
 </body>
+
 </html>
-```
